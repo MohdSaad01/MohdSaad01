@@ -16,9 +16,10 @@
 
 ---
 
-### **Github Statistics**
+### **GitHub Statistics**
 <p align="center">
   <img src="https://raw.githubusercontent.com/MohdSaad01/github-stats/generated/overview.svg#gh-dark-mode-only" />
+  <img src="https://raw.githubusercontent.com/MohdSaad01/github-stats/generated/overview.svg#gh-light-mode-only" />
 </p>
 
 ---
@@ -36,6 +37,7 @@
 ### **Top Languages**
 <p align="center">
   <img src="https://raw.githubusercontent.com/MohdSaad01/github-stats/generated/languages.svg#gh-dark-mode-only" />
+  <img src="https://raw.githubusercontent.com/MohdSaad01/github-stats/generated/languages.svg#gh-light-mode-only" />
 </p>
 
 ---
